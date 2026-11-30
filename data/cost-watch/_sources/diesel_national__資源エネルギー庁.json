@@ -1,7 +1,7 @@
 {
   "item_id": "diesel_national",
   "source_name": "資源エネルギー庁",
-  "source_url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/xlsx/261030k.xlsx",
+  "source_url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/xlsx/261130k.xlsx",
   "status": "ok",
   "current": 33511.0,
   "history": [
@@ -10,6 +10,6 @@
       "value": 33511.0
     }
   ],
-  "fetched_at": "2026-11-23T06:39:17Z",
+  "fetched_at": "2026-11-30T07:10:37Z",
   "error": null
 }

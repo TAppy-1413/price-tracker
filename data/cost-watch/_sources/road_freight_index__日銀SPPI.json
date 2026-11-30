@@ -3,7 +3,7 @@
   "source_name": "日銀SPPI",
   "source_url": "https://www.boj.or.jp/statistics/pi/sppi_2020/index.htm",
   "status": "ok",
-  "current": 113.3,
+  "current": 113.4,
   "history": [
     {
       "date": "2000-01-01",
@@ -1288,8 +1288,12 @@
     {
       "date": "2026-09-01",
       "value": 113.3
+    },
+    {
+      "date": "2026-10-01",
+      "value": 113.4
     }
   ],
-  "fetched_at": "2026-11-23T06:39:45Z",
+  "fetched_at": "2026-11-30T07:11:06Z",
   "error": null
 }
