@@ -1,7 +1,7 @@
 {
   "category": "materials",
   "category_name_ja": "材料費",
-  "last_updated": "2026-11-30T07:11:06Z",
+  "last_updated": "2026-12-07T07:10:05Z",
   "items": [
     {
       "id": "steel_hot_rolled",
@@ -17,7 +17,7 @@
           "name": "JAPIA",
           "current": 99.0,
           "url": "https://www.japia.or.jp/?topics=press-release",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "stale",
           "history": [
             {
@@ -2530,7 +2530,7 @@
             "mom_pct": 0.0,
             "yoy_pct": -5.71
           },
-          "error": "latest 2026-03-01 is 274 days old (>90)"
+          "error": "latest 2026-03-01 is 281 days old (>90)"
         }
       ]
     },
@@ -2540,8 +2540,8 @@
       "unit": "円/kg",
       "display_mode": "single",
       "value_range": {
-        "min": 449.79,
-        "max": 449.79
+        "min": 472.43,
+        "max": 472.43
       },
       "sources_count": 1,
       "consistency_flag": "single",
@@ -2551,7 +2551,7 @@
           "name": "JAPIA",
           "current": 634.175,
           "url": "https://www.japia.or.jp/?topics=press-release",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "stale",
           "history": [
             {
@@ -3288,13 +3288,13 @@
             "mom_pct": 10.02,
             "yoy_pct": 28.41
           },
-          "error": "latest 2026-03-01 is 274 days old (>90)"
+          "error": "latest 2026-03-01 is 281 days old (>90)"
         },
         {
           "name": "World Bank",
-          "current": 449.79,
+          "current": 472.43,
           "url": "https://www.worldbank.org/en/research/commodity-markets",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "ok",
           "history": [
             {
@@ -4747,13 +4747,17 @@
             },
             {
               "date": "2026-11-23",
-              "value": 449.79
+              "value": 450.29
+            },
+            {
+              "date": "2026-11-30",
+              "value": 472.43
             }
           ],
           "comparisons": {
-            "wow_pct": -0.8,
-            "mom_pct": -12.27,
-            "yoy_pct": 2.18
+            "wow_pct": 4.92,
+            "mom_pct": -9.43,
+            "yoy_pct": 7.32
           }
         }
       ]
@@ -4764,8 +4768,8 @@
       "unit": "円/kg",
       "display_mode": "single",
       "value_range": {
-        "min": 1873.29,
-        "max": 1873.29
+        "min": 1994.67,
+        "max": 1994.67
       },
       "sources_count": 1,
       "consistency_flag": "single",
@@ -4775,7 +4779,7 @@
           "name": "JAPIA",
           "current": 2089.5,
           "url": "https://www.japia.or.jp/?topics=press-release",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "stale",
           "history": [
             {
@@ -5944,13 +5948,13 @@
             "mom_pct": -1.9,
             "yoy_pct": 39.64
           },
-          "error": "latest 2026-03-01 is 274 days old (>90)"
+          "error": "latest 2026-03-01 is 281 days old (>90)"
         },
         {
           "name": "World Bank",
-          "current": 1873.29,
+          "current": 1994.67,
           "url": "https://www.worldbank.org/en/research/commodity-markets",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "ok",
           "history": [
             {
@@ -7403,13 +7407,17 @@
             },
             {
               "date": "2026-11-23",
-              "value": 1873.29
+              "value": 1940.59
+            },
+            {
+              "date": "2026-11-30",
+              "value": 1994.67
             }
           ],
           "comparisons": {
-            "wow_pct": -2.14,
-            "mom_pct": -16.35,
-            "yoy_pct": 10.96
+            "wow_pct": 2.79,
+            "mom_pct": -11.09,
+            "yoy_pct": 18.15
           }
         }
       ]
@@ -7420,8 +7428,8 @@
       "unit": "円/kg",
       "display_mode": "single",
       "value_range": {
-        "min": 370.97,
-        "max": 370.97
+        "min": 374.93,
+        "max": 374.93
       },
       "sources_count": 1,
       "consistency_flag": "single",
@@ -7429,9 +7437,9 @@
       "sources": [
         {
           "name": "World Bank",
-          "current": 370.97,
+          "current": 374.93,
           "url": "https://www.worldbank.org/en/research/commodity-markets",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "ok",
           "history": [
             {
@@ -8884,13 +8892,17 @@
             },
             {
               "date": "2026-11-23",
-              "value": 370.97
+              "value": 371.44
+            },
+            {
+              "date": "2026-11-30",
+              "value": 374.93
             }
           ],
           "comparisons": {
-            "wow_pct": 0.51,
-            "mom_pct": 1.59,
-            "yoy_pct": -83.81
+            "wow_pct": 0.94,
+            "mom_pct": 2.21,
+            "yoy_pct": -83.63
           }
         }
       ]

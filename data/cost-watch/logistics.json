@@ -1,7 +1,7 @@
 {
   "category": "logistics",
   "category_name_ja": "物流費",
-  "last_updated": "2026-11-30T07:11:06Z",
+  "last_updated": "2026-12-07T07:10:05Z",
   "items": [
     {
       "id": "road_freight_index",
@@ -20,7 +20,7 @@
           "name": "日銀SPPI",
           "current": 113.4,
           "url": "https://www.boj.or.jp/statistics/pi/sppi_2020/index.htm",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "ok",
           "history": [
             {
@@ -1334,7 +1334,7 @@
           "name": "JAPIA",
           "current": 153.83,
           "url": "https://www.japia.or.jp/",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "stale",
           "history": [
             {
@@ -3055,7 +3055,7 @@
             "mom_pct": 15.1,
             "yoy_pct": 0.84
           },
-          "error": "latest 2026-03-01 is 274 days old (>90)"
+          "error": "latest 2026-03-01 is 281 days old (>90)"
         }
       ]
     },
@@ -3073,7 +3073,7 @@
           "name": "JAPIA",
           "current": 11452.61,
           "url": "https://www.japia.or.jp/",
-          "fetched_at": "2026-11-30T07:11:06Z",
+          "fetched_at": "2026-12-07T07:10:05Z",
           "status": "stale",
           "history": [
             {
@@ -4006,7 +4006,7 @@
             "mom_pct": 59.98,
             "yoy_pct": 2.42
           },
-          "error": "latest 2026-03-01 is 274 days old (>90)"
+          "error": "latest 2026-03-01 is 281 days old (>90)"
         }
       ]
     }
