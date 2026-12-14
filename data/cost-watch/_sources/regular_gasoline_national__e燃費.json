@@ -3,7 +3,7 @@
   "source_name": "e燃費",
   "source_url": "https://e-nenpi.com/gs/price_graph/6/1/0/",
   "status": "ok",
-  "current": 159.1,
+  "current": 161.2,
   "history": [
     {
       "date": "2022-01-01",
@@ -243,13 +243,13 @@
     },
     {
       "date": "2026-12-01",
-      "value": 157.8
+      "value": 159.0
     },
     {
-      "date": "2026-12-07",
-      "value": 159.1
+      "date": "2026-12-13",
+      "value": 161.2
     }
   ],
-  "fetched_at": "2026-12-07T07:09:07Z",
+  "fetched_at": "2026-12-14T13:13:22Z",
   "error": null
 }

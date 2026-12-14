@@ -3,7 +3,7 @@
   "source_name": "World Bank",
   "source_url": "https://www.worldbank.org/en/research/commodity-markets",
   "status": "ok",
-  "current": 472.43,
+  "current": 463.53,
   "history": [
     {
       "date": "2000-01-01",
@@ -1459,9 +1459,13 @@
     },
     {
       "date": "2026-11-30",
-      "value": 472.43
+      "value": 470.79
+    },
+    {
+      "date": "2026-12-07",
+      "value": 463.53
     }
   ],
-  "fetched_at": "2026-12-07T07:10:05Z",
+  "fetched_at": "2026-12-14T13:13:59Z",
   "error": null
 }
