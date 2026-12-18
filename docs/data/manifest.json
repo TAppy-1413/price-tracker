@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 22:36 JST",
+  "generated_at": "2026-12-18 12:52 JST",
   "sources": {
     "diesel": {
       "rows": 0,
@@ -42,8 +42,8 @@
       "latest": "2026-11-01"
     },
     "metals": {
-      "rows": 365,
-      "latest": "2026-12-07"
+      "rows": 366,
+      "latest": "2026-12-14"
     },
     "min_wage": {
       "rows": 26,
