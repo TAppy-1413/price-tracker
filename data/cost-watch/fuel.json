@@ -1,7 +1,7 @@
 {
   "category": "fuel",
   "category_name_ja": "燃料",
-  "last_updated": "2026-12-14T13:13:59Z",
+  "last_updated": "2026-12-21T04:47:24Z",
   "items": [
     {
       "id": "regular_gasoline_national",
@@ -9,18 +9,18 @@
       "unit": "円/L",
       "display_mode": "range",
       "value_range": {
-        "min": 161.2,
+        "min": 162.3,
         "max": 33511.0
       },
       "sources_count": 2,
       "consistency_flag": "divergent",
-      "max_deviation_pct": 198.09,
+      "max_deviation_pct": 198.07,
       "sources": [
         {
           "name": "e燃費",
-          "current": 161.2,
+          "current": 162.3,
           "url": "https://e-nenpi.com/gs/price_graph/6/1/0/",
-          "fetched_at": "2026-12-14T13:13:22Z",
+          "fetched_at": "2026-12-21T04:46:27Z",
           "status": "ok",
           "history": [
             {
@@ -261,24 +261,24 @@
             },
             {
               "date": "2026-12-01",
-              "value": 159.0
+              "value": 159.8
             },
             {
-              "date": "2026-12-13",
-              "value": 161.2
+              "date": "2026-12-20",
+              "value": 162.3
             }
           ],
           "comparisons": {
-            "wow_pct": 1.38,
-            "mom_pct": 2.94,
-            "yoy_pct": 11.1
+            "wow_pct": 1.56,
+            "mom_pct": 3.64,
+            "yoy_pct": 11.85
           }
         },
         {
           "name": "石油情報センター",
           "current": 157.6,
           "url": "https://oil-info.ieej.or.jp/price/data/SekiyuWeekly.xls",
-          "fetched_at": "2026-12-14T13:13:22Z",
+          "fetched_at": "2026-12-21T04:46:27Z",
           "status": "stale",
           "history": [
             {
@@ -495,13 +495,13 @@
             "mom_pct": 9.83,
             "yoy_pct": null
           },
-          "error": "latest data point 2012-03-26 is 5376 days old (>14)"
+          "error": "latest data point 2012-03-26 is 5383 days old (>14)"
         },
         {
           "name": "資源エネルギー庁",
           "current": 33511.0,
-          "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/xlsx/261130k.xlsx",
-          "fetched_at": "2026-12-14T13:13:30Z",
+          "url": "https://www.enecho.meti.go.jp/files/000008127.xlsx",
+          "fetched_at": "2026-12-21T04:46:56Z",
           "status": "ok",
           "history": [
             {
@@ -523,18 +523,18 @@
       "unit": "円/L",
       "display_mode": "range",
       "value_range": {
-        "min": 147.3,
+        "min": 149.4,
         "max": 33511.0
       },
       "sources_count": 2,
       "consistency_flag": "divergent",
-      "max_deviation_pct": 198.25,
+      "max_deviation_pct": 198.22,
       "sources": [
         {
           "name": "e燃費",
-          "current": 147.3,
+          "current": 149.4,
           "url": "https://e-nenpi.com/gs/price_graph/6/3/0/",
-          "fetched_at": "2026-12-14T13:13:22Z",
+          "fetched_at": "2026-12-21T04:46:27Z",
           "status": "ok",
           "history": [
             {
@@ -767,7 +767,7 @@
             },
             {
               "date": "2026-10-01",
-              "value": 144.5
+              "value": 144.6
             },
             {
               "date": "2026-11-01",
@@ -775,24 +775,24 @@
             },
             {
               "date": "2026-12-01",
-              "value": 147.2
+              "value": 148.0
             },
             {
-              "date": "2026-12-13",
-              "value": 147.3
+              "date": "2026-12-20",
+              "value": 149.4
             }
           ],
           "comparisons": {
-            "wow_pct": 0.07,
-            "mom_pct": 2.01,
-            "yoy_pct": 14.81
+            "wow_pct": 0.95,
+            "mom_pct": 3.46,
+            "yoy_pct": 16.45
           }
         },
         {
           "name": "石油情報センター",
           "current": 136.6,
           "url": "https://oil-info.ieej.or.jp/price/data/SekiyuWeekly.xls",
-          "fetched_at": "2026-12-14T13:13:22Z",
+          "fetched_at": "2026-12-21T04:46:27Z",
           "status": "stale",
           "history": [
             {
@@ -1009,13 +1009,13 @@
             "mom_pct": 9.54,
             "yoy_pct": null
           },
-          "error": "latest data point 2012-03-26 is 5376 days old (>14)"
+          "error": "latest data point 2012-03-26 is 5383 days old (>14)"
         },
         {
           "name": "資源エネルギー庁",
           "current": 33511.0,
-          "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/xlsx/261130k.xlsx",
-          "fetched_at": "2026-12-14T13:13:30Z",
+          "url": "https://www.enecho.meti.go.jp/files/000008127.xlsx",
+          "fetched_at": "2026-12-21T04:46:56Z",
           "status": "ok",
           "history": [
             {
@@ -1048,7 +1048,7 @@
           "name": "石油情報センター",
           "current": 157.4,
           "url": "https://oil-info.ieej.or.jp/price/data/SekiyuWeekly.xls",
-          "fetched_at": "2026-12-14T13:13:22Z",
+          "fetched_at": "2026-12-21T04:46:27Z",
           "status": "stale",
           "history": [
             {
@@ -1265,13 +1265,13 @@
             "mom_pct": 10.07,
             "yoy_pct": null
           },
-          "error": "latest data point 2012-03-26 is 5376 days old (>14)"
+          "error": "latest data point 2012-03-26 is 5383 days old (>14)"
         },
         {
           "name": "資源エネルギー庁",
           "current": 33259.0,
-          "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/xlsx/261130k.xlsx",
-          "fetched_at": "2026-12-14T13:13:30Z",
+          "url": "https://www.enecho.meti.go.jp/files/000008127.xlsx",
+          "fetched_at": "2026-12-21T04:46:56Z",
           "status": "ok",
           "history": [
             {
